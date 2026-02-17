@@ -1,0 +1,109 @@
+/**
+ * Theme CSS Variables
+ *
+ * 주의:
+ * - Tailwind config에서는 hex를 직접 쓰지 않고 var(--...)로만 참조합니다.
+ * - 이 파일은 실제 런타임에서 로드되어야 합니다. (예: app entry에 import)
+ */
+
+:root {
+  /* Generated from Figma Color variables */
+  --color-black-black200: #181717;
+  --color-black-black-100: #2e2e2e;
+
+  --color-purple-purple100: #270355;
+  --color-purple-purple50: #9747ff;
+  --color-purple-purple10: #f4ecff;
+
+  --color-red-red50: #ff2222;
+  --color-green-green80: #10864d;
+  --color-yellow-yellow50: #ffd647;
+  --color-orange-orange70: #e16c00;
+
+  --color-blue-blue-100: #002459;
+  --color-blue-blue-90: #002e73;
+  --color-blue-blue-80: #003d99;
+  --color-blue-blue-70: #004dbf;
+  --color-blue-blue-60: #0052cc;
+  --color-blue-blue-50: #005ce6;
+  --color-blue-blue-40: #0066ff;
+  --color-blue-blue-30: #b0d0ff;
+  --color-blue-blue-20: #d9e8ff;
+  --color-blue-blue-10: #e6f0ff;
+
+  /* Generated from Figma Typography variables */
+  --typography-text-height-t24-h: 40px;
+  --typography-text-height-t32-h: 44px;
+  --typography-text-height-t20-h: 36px;
+  --typography-text-height-t16-h: 24px;
+  --typography-text-height-t12-h: 18px;
+  --typography-token-36: 36px;
+  --typography-token-20: 20px;
+
+  --typography-head-2-font-family: Roboto;
+  --typography-head-2-font-size: 24px;
+  --typography-head-2-font-weight: 700;
+  --typography-head-2-line-height: var(--typography-text-height-t24-h);
+  --typography-head-2-letter-spacing: 0px;
+
+  --typography-head-1-font-family: Roboto;
+  --typography-head-1-font-size: 32px;
+  --typography-head-1-font-weight: 700;
+  --typography-head-1-line-height: var(--typography-text-height-t32-h);
+  --typography-head-1-letter-spacing: 0px;
+
+  --typography-sub1-b-font-family: Roboto;
+  --typography-sub1-b-font-size: 20px;
+  --typography-sub1-b-font-weight: 500;
+  --typography-sub1-b-line-height: var(--typography-token-36);
+  --typography-sub1-b-letter-spacing: 0px;
+
+  --typography-sub-1-font-family: Roboto;
+  --typography-sub-1-font-size: 20px;
+  --typography-sub-1-font-weight: 400;
+  --typography-sub-1-line-height: var(--typography-text-height-t20-h);
+  --typography-sub-1-letter-spacing: 0px;
+
+  --typography-body-1-font-family: Roboto;
+  --typography-body-1-font-size: 16px;
+  --typography-body-1-font-weight: 400;
+  --typography-body-1-line-height: var(--typography-text-height-t16-h);
+  --typography-body-1-letter-spacing: 0px;
+
+  --typography-body-2-font-family: Roboto;
+  --typography-body-2-font-size: 14px;
+  --typography-body-2-font-weight: 400;
+  --typography-body-2-line-height: var(--typography-token-20);
+  --typography-body-2-letter-spacing: 0px;
+
+  --typography-body-2-b-font-family: Roboto;
+  --typography-body-2-b-font-size: 14px;
+  --typography-body-2-b-font-weight: 600;
+  --typography-body-2-b-line-height: var(--typography-token-20);
+  --typography-body-2-b-letter-spacing: 0px;
+
+  --typography-body-1-b-font-family: Roboto;
+  --typography-body-1-b-font-size: 16px;
+  --typography-body-1-b-font-weight: 600;
+  --typography-body-1-b-line-height: var(--typography-text-height-t16-h);
+  --typography-body-1-b-letter-spacing: 0px;
+
+  --typography-body-3-font-family: Roboto;
+  --typography-body-3-font-size: 12px;
+  --typography-body-3-font-weight: 400;
+  --typography-body-3-line-height: var(--typography-text-height-t12-h);
+  --typography-body-3-letter-spacing: 0px;
+
+  --typography-button-font-family: Roboto;
+  --typography-button-font-size: 16px;
+  --typography-button-font-weight: 600;
+  --typography-button-line-height: var(--typography-text-height-t16-h);
+  --typography-button-letter-spacing: 0px;
+
+  --typography-body-body3-1418-font-family: Inter;
+  --typography-body-body3-1418-font-size: 14px;
+  --typography-body-body3-1418-font-weight: 400;
+  --typography-body-body3-1418-line-height: 18px;
+  --typography-body-body3-1418-letter-spacing: 0px;
+}
+
